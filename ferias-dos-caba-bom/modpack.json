@@ -1,0 +1,11 @@
+{
+  "id": "ferias-dos-caba-bom",
+  "name": "Férias dos Caba Bom",
+  "game": "minecraft",
+  "gameVersion": "1.7.10",
+  "loader": "forge",
+  "loaderVersion": "1.7.10",
+  "modpackVersion": "1.0.0",
+  "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/mc/ferias-dos-caba-bom-1.0.0.zip",
+  "sha256": "<hash-opcional-para-validacao>"
+}
