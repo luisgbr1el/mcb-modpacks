@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-12T00:00:00Z",
   "app": {
     "version": "0.1.0",
-    "downloadUrl": "https://github.com/<user>/<repo>/releases/download/app-v0.1.0/MCB.exe",
+    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/app-v0.1.0/MCB.exe",
     "sha256": "<hash-opcional-para-validacao>",
     "changelog": "Versão inicial do MCB"
   },
@@ -11,21 +11,21 @@
     {
       "id": "minecraft",
       "name": "Minecraft",
-      "iconUrl": "https://raw.githubusercontent.com/<user>/<repo>/main/games/Minecraft/icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Minecraft/icon.png",
       "managedLaunch": true,
       "modpacks": [
         {
           "id": "ferias-dos-caba-bom",
           "name": "Férias dos Caba Bom",
           "version": "1.0.0",
-          "manifestUrl": "https://raw.githubusercontent.com/<user>/<repo>/main/games/Minecraft/ferias-dos-caba-bom/modpack.json"
+          "manifestUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Minecraft/ferias-dos-caba-bom/modpack.json"
         }
       ]
     },
     {
       "id": "lethal-company",
       "name": "Lethal Company",
-      "iconUrl": "https://raw.githubusercontent.com/<user>/<repo>/main/games/Lethal-Company/icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Lethal-Company/icon.png",
       "managedLaunch": false,
       "targetSubdir": "BepInEx",
       "defaultExe": "Lethal Company.exe",
@@ -34,7 +34,7 @@
           "id": "apenas-amigos",
           "name": "Apenas Amigos",
           "version": "1.0.0",
-          "manifestUrl": "https://raw.githubusercontent.com/<user>/<repo>/main/games/Lethal-Company/apenas-amigos/modpack.json"
+          "manifestUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Lethal-Company/apenas-amigos/modpack.json"
         }
       ]
     }
