@@ -23,18 +23,18 @@
       ]
     },
     {
-      "id": "lethal-company",
-      "name": "Lethal Company",
-      "iconUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Lethal-Company/icon.png",
+      "id": "big-walk",
+      "name": "Big Walk",
+      "iconUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Big-Walk/icon.png",
       "managedLaunch": false,
       "targetSubdir": "BepInEx",
-      "defaultExe": "Lethal Company.exe",
+      "defaultExe": "Big Walk.exe",
       "modpacks": [
         {
           "id": "apenas-amigos",
           "name": "Apenas Amigos",
           "version": "1.0.0",
-          "manifestUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Lethal-Company/apenas-amigos/modpack.json"
+          "manifestUrl": "https://raw.githubusercontent.com/luisgbr1el/mcb-modpacks/main/games/Big-Walk/apenas-amigos/modpack.json"
         }
       ]
     }
