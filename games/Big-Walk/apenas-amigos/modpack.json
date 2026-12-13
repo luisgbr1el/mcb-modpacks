@@ -1,0 +1,12 @@
+{
+  "id": "apenas-amigos",
+  "name": "Apenas amigos",
+  "game": "big-walk",
+  "gameVersion": "1.4.7",
+  "loader": "BepInEx",
+  "loaderVersion": "6.6.0",
+  "modpackVersion": "1.0.0",
+  "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/big-walk/big-walk-1.0.0.zip",
+  "sha256": "5680a140fd5de30966c638e2f910cfcac67d5c28401cfab45f2d5929cc5a7f05",
+  "loaderInstallerUrl": "https://github.com/BepInEx/BepInEx/releases/download/v6.0.0-pre.1/BepInEx_UnityIL2CPP_x64_6.0.0-pre.1.zip"
+}
