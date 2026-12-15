@@ -3,8 +3,7 @@
   "updatedAt": "2026-12-12T00:00:00Z",
   "app": {
     "version": "0.1.0",
-    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/app-v0.1.0/MCB.exe",
-    "sha256": "<hash-opcional-para-validacao>",
+    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/0.1.0/MCB-0.1.0-x64.exe",
     "changelog": "Versão inicial do MCB"
   },
   "games": [
