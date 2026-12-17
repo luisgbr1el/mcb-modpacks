@@ -7,6 +7,6 @@
   "loaderVersion": "1.7.10",
   "modpackVersion": "1.0.1",
   "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/mc/ferias-dos-caba-bom-1.0.1.zip",
-  "loaderInstallerUrl": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-installer.jar"
+  "loaderInstallerUrl": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-installer.jar",
   "changelog": "- Removendo mod de Rich Presence do Discord desnecessário, visto que o launcher já possui o próprio."
 }
