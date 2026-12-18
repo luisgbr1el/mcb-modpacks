@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:10:00Z",
+  "updatedAt": "2026-12-17T22:15:00Z",
   "app": {
-    "version": "0.1.1",
-    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/0.1.1/MCB-0.1.1-x64.exe",
-    "changelog": "Implementando melhorias na interface do launcher."
+    "version": "0.2.0",
+    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/0.2.0/MCB-0.2.0-x64.exe",
+    "changelog": "Implementando integração com Discord e menu de Atividades."
   },
   "games": [
     {
