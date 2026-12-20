@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T00:05:00Z",
+  "updatedAt": "2026-12-20T00:26:00Z",
   "app": {
-    "version": "0.3.0",
-    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/0.3.0/MCB-0.3.0-x64.exe",
+    "version": "0.3.1",
+    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/0.3.1/MCB-0.3.1-x64.exe",
     "changelog": "Implementando integração com o CurseForge para montagem de modpacks via Launcher."
   },
   "games": [
