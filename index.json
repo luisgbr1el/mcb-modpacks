@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:40:00Z",
+  "updatedAt": "2026-12-20T23:50:00Z",
   "app": {
-    "version": "0.3.2",
-    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/0.3.2/MCB-0.3.2-x64.exe",
-    "changelog": "Resolvendo alguns bugs."
+    "version": "0.3.3",
+    "downloadUrl": "https://github.com/luisgbr1el/mcb-modpacks/releases/download/0.3.3/MCB-0.3.3-x64.exe",
+    "changelog": "- Adicionando quebra de linha aos textos de changelogs.\n- Melhorias visuais na tela de atividades e no estilo do launcher num geral."
   },
   "games": [
     {
